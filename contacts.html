@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jemuel's Web</title>
+<style>
+body {
+    background-color: bisque;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, section, article, footer {
+    padding: 10px 20px;
+}
+
+header h1 {
+    color: rgb(88, 64, 28);
+    text-align: center;
+    font-family: cursive;
+}
+
+nav {
+    background-color: rgb(210, 180, 140);
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(88, 64, 28);
+}
+
+h3, h4, h5 {
+    color: rgb(95, 55, 1);
+}
+
+article {
+    color: rgb(95, 55, 1);
+}
+
+footer {
+    background-color: rgb(210, 180, 140);
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>My FAQ's About Me ^^</h1>
+</header>
+
+<!-- Navigation Bar -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contacts.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+</nav>
+
+
+<!-- CONTACTS -->
+<section>
+    <h4 style="text-align:center; text-decoration: underline;">Contacts and Feedback Form</h4>
+    <article style="text-align:center;">
+        <form action="#" method="post">
+            <p>Username: <input type="text" name="username" required></p>
+            <p>Email: <input type="email" name="email" required></p>
+            
+            <p>Rate your experience:</p>
+            <p>
+                <input type="radio" name="rating" value="1"> 1
+                <input type="radio" name="rating" value="2"> 2
+                <input type="radio" name="rating" value="3"> 3
+                <input type="radio" name="rating" value="4"> 4
+                <input type="radio" name="rating" value="5"> 5
+            </p>
+
+            <p>Recommendation:<br>
+            <textarea name="recommendation" rows="4" cols="50" placeholder="Your recommendation..."></textarea></p>
+
+            <button type="submit">Submit</button>
+        </form>
+    </article>
+</section>
+
+<!-- Footer -->
+<footer>
+    &copy; 2026 Jemuel Efa. All rights reserved.
+</footer>
+
+</body>
+</html>
